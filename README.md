@@ -1,4 +1,4 @@
-<h1 align="center">✨ Slack Clone with Chat & Video Calling ✨</h1>
+<h1 align="center">✨ abdi's with Chat & Video</h1>
 
 ![Demo App](/frontend/public/screenshot-for-readme.png)
 
@@ -70,3 +70,4 @@ cd frontend
 npm install
 npm run dev
 ```
+
